@@ -1,0 +1,6 @@
+{
+  "name": "InstaDownloader",
+  "description": "A premium Material 3 Instagram video, reel, and photo downloader supporting high-quality preview, copy links, and historic offline records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
